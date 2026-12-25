@@ -1,0 +1,23 @@
+{
+  "name": "telepulse-messenger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram-style web/PWA messenger built with Node.js, Socket.io, SQLite, React, and Google OAuth 2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "build": "npm --prefix client run build",
+    "install:all": "npm install && npm --prefix client install"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.2",
+    "socket.io": "^4.8.1"
+  }
+}
